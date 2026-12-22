@@ -1,0 +1,1696 @@
+[
+ {
+  "name": "Everyday Tee",
+  "slug": "everyday-tee",
+  "description": "A softly structured crew-neck tee cut from 100% organic cotton jersey. Pre-washed for a lived-in feel from day one.",
+  "category": "apparel",
+  "tags": [
+   "tee",
+   "cotton",
+   "basics",
+   "t-shirt"
+  ],
+  "price": 2800,
+  "compareAtPrice": null,
+  "featured": true,
+  "specs": [
+   "100% organic cotton, 180gsm",
+   "Relaxed regular fit",
+   "Pre-shrunk and garment dyed",
+   "Machine wash cold"
+  ],
+  "images": [
+   {
+    "url": "/products/everyday-tee-ivory-1.jpg",
+    "alt": "Everyday Tee in Ivory",
+    "color": "Ivory"
+   },
+   {
+    "url": "/products/everyday-tee-ivory-2.jpg",
+    "alt": "Everyday Tee in Ivory - detail",
+    "color": "Ivory"
+   },
+   {
+    "url": "/products/everyday-tee-black-1.jpg",
+    "alt": "Everyday Tee in Black",
+    "color": "Black"
+   },
+   {
+    "url": "/products/everyday-tee-black-2.jpg",
+    "alt": "Everyday Tee in Black - detail",
+    "color": "Black"
+   },
+   {
+    "url": "/products/everyday-tee-sage-1.jpg",
+    "alt": "Everyday Tee in Sage",
+    "color": "Sage"
+   },
+   {
+    "url": "/products/everyday-tee-sage-2.jpg",
+    "alt": "Everyday Tee in Sage - detail",
+    "color": "Sage"
+   }
+  ],
+  "variants": [
+   {
+    "sku": "ET-IVO-XS",
+    "size": "XS",
+    "color": "Ivory",
+    "colorHex": "#f1ece2",
+    "stock": 3
+   },
+   {
+    "sku": "ET-IVO-S",
+    "size": "S",
+    "color": "Ivory",
+    "colorHex": "#f1ece2",
+    "stock": 25
+   },
+   {
+    "sku": "ET-IVO-M",
+    "size": "M",
+    "color": "Ivory",
+    "colorHex": "#f1ece2",
+    "stock": 12
+   },
+   {
+    "sku": "ET-IVO-L",
+    "size": "L",
+    "color": "Ivory",
+    "colorHex": "#f1ece2",
+    "stock": 2
+   },
+   {
+    "sku": "ET-IVO-XL",
+    "size": "XL",
+    "color": "Ivory",
+    "colorHex": "#f1ece2",
+    "stock": 8
+   },
+   {
+    "sku": "ET-BLA-XS",
+    "size": "XS",
+    "color": "Black",
+    "colorHex": "#1f1f1f",
+    "stock": 15
+   },
+   {
+    "sku": "ET-BLA-S",
+    "size": "S",
+    "color": "Black",
+    "colorHex": "#1f1f1f",
+    "stock": 2
+   },
+   {
+    "sku": "ET-BLA-M",
+    "size": "M",
+    "color": "Black",
+    "colorHex": "#1f1f1f",
+    "stock": 15
+   },
+   {
+    "sku": "ET-BLA-L",
+    "size": "L",
+    "color": "Black",
+    "colorHex": "#1f1f1f",
+    "stock": 25
+   },
+   {
+    "sku": "ET-BLA-XL",
+    "size": "XL",
+    "color": "Black",
+    "colorHex": "#1f1f1f",
+    "stock": 25
+   },
+   {
+    "sku": "ET-SAG-XS",
+    "size": "XS",
+    "color": "Sage",
+    "colorHex": "#9caf88",
+    "stock": 12
+   },
+   {
+    "sku": "ET-SAG-S",
+    "size": "S",
+    "color": "Sage",
+    "colorHex": "#9caf88",
+    "stock": 8
+   },
+   {
+    "sku": "ET-SAG-M",
+    "size": "M",
+    "color": "Sage",
+    "colorHex": "#9caf88",
+    "stock": 8
+   },
+   {
+    "sku": "ET-SAG-L",
+    "size": "L",
+    "color": "Sage",
+    "colorHex": "#9caf88",
+    "stock": 15
+   },
+   {
+    "sku": "ET-SAG-XL",
+    "size": "XL",
+    "color": "Sage",
+    "colorHex": "#9caf88",
+    "stock": 25
+   }
+  ]
+ },
+ {
+  "name": "Heavyweight Hoodie",
+  "slug": "heavyweight-hoodie",
+  "description": "Brushed-back fleece in a substantial 450gsm weight, with a double-lined hood and a roomy kangaroo pocket.",
+  "category": "apparel",
+  "tags": [
+   "hoodie",
+   "sweatshirt",
+   "fleece",
+   "sale"
+  ],
+  "price": 7800,
+  "compareAtPrice": 9800,
+  "featured": true,
+  "specs": [
+   "450gsm cotton fleece",
+   "Double-lined hood",
+   "Ribbed cuffs and hem",
+   "Oversized fit - size down for a closer fit"
+  ],
+  "images": [
+   {
+    "url": "/products/heavyweight-hoodie-charcoal-1.jpg",
+    "alt": "Heavyweight Hoodie in Charcoal",
+    "color": "Charcoal"
+   },
+   {
+    "url": "/products/heavyweight-hoodie-charcoal-2.jpg",
+    "alt": "Heavyweight Hoodie in Charcoal - detail",
+    "color": "Charcoal"
+   },
+   {
+    "url": "/products/heavyweight-hoodie-oat-1.jpg",
+    "alt": "Heavyweight Hoodie in Oat",
+    "color": "Oat"
+   },
+   {
+    "url": "/products/heavyweight-hoodie-oat-2.jpg",
+    "alt": "Heavyweight Hoodie in Oat - detail",
+    "color": "Oat"
+   },
+   {
+    "url": "/products/heavyweight-hoodie-rust-1.jpg",
+    "alt": "Heavyweight Hoodie in Rust",
+    "color": "Rust"
+   },
+   {
+    "url": "/products/heavyweight-hoodie-rust-2.jpg",
+    "alt": "Heavyweight Hoodie in Rust - detail",
+    "color": "Rust"
+   }
+  ],
+  "variants": [
+   {
+    "sku": "HH-CHA-XS",
+    "size": "XS",
+    "color": "Charcoal",
+    "colorHex": "#4a4a4a",
+    "stock": 15
+   },
+   {
+    "sku": "HH-CHA-S",
+    "size": "S",
+    "color": "Charcoal",
+    "colorHex": "#4a4a4a",
+    "stock": 2
+   },
+   {
+    "sku": "HH-CHA-M",
+    "size": "M",
+    "color": "Charcoal",
+    "colorHex": "#4a4a4a",
+    "stock": 8
+   },
+   {
+    "sku": "HH-CHA-L",
+    "size": "L",
+    "color": "Charcoal",
+    "colorHex": "#4a4a4a",
+    "stock": 8
+   },
+   {
+    "sku": "HH-CHA-XL",
+    "size": "XL",
+    "color": "Charcoal",
+    "colorHex": "#4a4a4a",
+    "stock": 15
+   },
+   {
+    "sku": "HH-OAT-XS",
+    "size": "XS",
+    "color": "Oat",
+    "colorHex": "#d8c9b0",
+    "stock": 15
+   },
+   {
+    "sku": "HH-OAT-S",
+    "size": "S",
+    "color": "Oat",
+    "colorHex": "#d8c9b0",
+    "stock": 2
+   },
+   {
+    "sku": "HH-OAT-M",
+    "size": "M",
+    "color": "Oat",
+    "colorHex": "#d8c9b0",
+    "stock": 2
+   },
+   {
+    "sku": "HH-OAT-L",
+    "size": "L",
+    "color": "Oat",
+    "colorHex": "#d8c9b0",
+    "stock": 25
+   },
+   {
+    "sku": "HH-OAT-XL",
+    "size": "XL",
+    "color": "Oat",
+    "colorHex": "#d8c9b0",
+    "stock": 15
+   },
+   {
+    "sku": "HH-RUS-XS",
+    "size": "XS",
+    "color": "Rust",
+    "colorHex": "#a8482b",
+    "stock": 8
+   },
+   {
+    "sku": "HH-RUS-S",
+    "size": "S",
+    "color": "Rust",
+    "colorHex": "#a8482b",
+    "stock": 8
+   },
+   {
+    "sku": "HH-RUS-M",
+    "size": "M",
+    "color": "Rust",
+    "colorHex": "#a8482b",
+    "stock": 25
+   },
+   {
+    "sku": "HH-RUS-L",
+    "size": "L",
+    "color": "Rust",
+    "colorHex": "#a8482b",
+    "stock": 8
+   },
+   {
+    "sku": "HH-RUS-XL",
+    "size": "XL",
+    "color": "Rust",
+    "colorHex": "#a8482b",
+    "stock": 15
+   }
+  ]
+ },
+ {
+  "name": "Straight Leg Jeans",
+  "slug": "straight-leg-jeans",
+  "description": "Non-stretch Japanese selvedge-style denim with a mid rise and a clean straight leg. Built to age beautifully.",
+  "category": "apparel",
+  "tags": [
+   "jeans",
+   "denim",
+   "trousers"
+  ],
+  "price": 8900,
+  "compareAtPrice": null,
+  "featured": false,
+  "specs": [
+   "100% cotton denim, 12oz",
+   "Mid rise, straight leg",
+   "Five-pocket styling",
+   "Inseam 32in"
+  ],
+  "images": [
+   {
+    "url": "/products/straight-leg-jeans-indigo-1.jpg",
+    "alt": "Straight Leg Jeans in Indigo",
+    "color": "Indigo"
+   },
+   {
+    "url": "/products/straight-leg-jeans-indigo-2.jpg",
+    "alt": "Straight Leg Jeans in Indigo - detail",
+    "color": "Indigo"
+   },
+   {
+    "url": "/products/straight-leg-jeans-washed-1.jpg",
+    "alt": "Straight Leg Jeans in Washed",
+    "color": "Washed"
+   },
+   {
+    "url": "/products/straight-leg-jeans-washed-2.jpg",
+    "alt": "Straight Leg Jeans in Washed - detail",
+    "color": "Washed"
+   },
+   {
+    "url": "/products/straight-leg-jeans-black-1.jpg",
+    "alt": "Straight Leg Jeans in Black",
+    "color": "Black"
+   },
+   {
+    "url": "/products/straight-leg-jeans-black-2.jpg",
+    "alt": "Straight Leg Jeans in Black - detail",
+    "color": "Black"
+   }
+  ],
+  "variants": [
+   {
+    "sku": "SLJ-IND-28",
+    "size": "28",
+    "color": "Indigo",
+    "colorHex": "#2c3e63",
+    "stock": 12
+   },
+   {
+    "sku": "SLJ-IND-30",
+    "size": "30",
+    "color": "Indigo",
+    "colorHex": "#2c3e63",
+    "stock": 15
+   },
+   {
+    "sku": "SLJ-IND-32",
+    "size": "32",
+    "color": "Indigo",
+    "colorHex": "#2c3e63",
+    "stock": 25
+   },
+   {
+    "sku": "SLJ-IND-34",
+    "size": "34",
+    "color": "Indigo",
+    "colorHex": "#2c3e63",
+    "stock": 2
+   },
+   {
+    "sku": "SLJ-IND-36",
+    "size": "36",
+    "color": "Indigo",
+    "colorHex": "#2c3e63",
+    "stock": 20
+   },
+   {
+    "sku": "SLJ-WAS-28",
+    "size": "28",
+    "color": "Washed",
+    "colorHex": "#7d97b8",
+    "stock": 5
+   },
+   {
+    "sku": "SLJ-WAS-30",
+    "size": "30",
+    "color": "Washed",
+    "colorHex": "#7d97b8",
+    "stock": 12
+   },
+   {
+    "sku": "SLJ-WAS-32",
+    "size": "32",
+    "color": "Washed",
+    "colorHex": "#7d97b8",
+    "stock": 15
+   },
+   {
+    "sku": "SLJ-WAS-34",
+    "size": "34",
+    "color": "Washed",
+    "colorHex": "#7d97b8",
+    "stock": 12
+   },
+   {
+    "sku": "SLJ-WAS-36",
+    "size": "36",
+    "color": "Washed",
+    "colorHex": "#7d97b8",
+    "stock": 3
+   },
+   {
+    "sku": "SLJ-BLA-28",
+    "size": "28",
+    "color": "Black",
+    "colorHex": "#262626",
+    "stock": 25
+   },
+   {
+    "sku": "SLJ-BLA-30",
+    "size": "30",
+    "color": "Black",
+    "colorHex": "#262626",
+    "stock": 5
+   },
+   {
+    "sku": "SLJ-BLA-32",
+    "size": "32",
+    "color": "Black",
+    "colorHex": "#262626",
+    "stock": 8
+   },
+   {
+    "sku": "SLJ-BLA-34",
+    "size": "34",
+    "color": "Black",
+    "colorHex": "#262626",
+    "stock": 20
+   },
+   {
+    "sku": "SLJ-BLA-36",
+    "size": "36",
+    "color": "Black",
+    "colorHex": "#262626",
+    "stock": 20
+   }
+  ]
+ },
+ {
+  "name": "Linen Slip Dress",
+  "slug": "linen-slip-dress",
+  "description": "A fluid midi slip dress in washed European linen with adjustable straps and a gently flared skirt.",
+  "category": "apparel",
+  "tags": [
+   "dress",
+   "linen",
+   "summer"
+  ],
+  "price": 11800,
+  "compareAtPrice": null,
+  "featured": true,
+  "specs": [
+   "100% European linen",
+   "Adjustable straps",
+   "Midi length",
+   "Machine wash gentle"
+  ],
+  "images": [
+   {
+    "url": "/products/linen-slip-dress-sand-1.jpg",
+    "alt": "Linen Slip Dress in Sand",
+    "color": "Sand"
+   },
+   {
+    "url": "/products/linen-slip-dress-sand-2.jpg",
+    "alt": "Linen Slip Dress in Sand - detail",
+    "color": "Sand"
+   },
+   {
+    "url": "/products/linen-slip-dress-olive-1.jpg",
+    "alt": "Linen Slip Dress in Olive",
+    "color": "Olive"
+   },
+   {
+    "url": "/products/linen-slip-dress-olive-2.jpg",
+    "alt": "Linen Slip Dress in Olive - detail",
+    "color": "Olive"
+   },
+   {
+    "url": "/products/linen-slip-dress-terracotta-1.jpg",
+    "alt": "Linen Slip Dress in Terracotta",
+    "color": "Terracotta"
+   },
+   {
+    "url": "/products/linen-slip-dress-terracotta-2.jpg",
+    "alt": "Linen Slip Dress in Terracotta - detail",
+    "color": "Terracotta"
+   }
+  ],
+  "variants": [
+   {
+    "sku": "LSD-SAN-XS",
+    "size": "XS",
+    "color": "Sand",
+    "colorHex": "#d9c7a6",
+    "stock": 25
+   },
+   {
+    "sku": "LSD-SAN-S",
+    "size": "S",
+    "color": "Sand",
+    "colorHex": "#d9c7a6",
+    "stock": 20
+   },
+   {
+    "sku": "LSD-SAN-M",
+    "size": "M",
+    "color": "Sand",
+    "colorHex": "#d9c7a6",
+    "stock": 0
+   },
+   {
+    "sku": "LSD-SAN-L",
+    "size": "L",
+    "color": "Sand",
+    "colorHex": "#d9c7a6",
+    "stock": 20
+   },
+   {
+    "sku": "LSD-OLI-XS",
+    "size": "XS",
+    "color": "Olive",
+    "colorHex": "#6b7048",
+    "stock": 2
+   },
+   {
+    "sku": "LSD-OLI-S",
+    "size": "S",
+    "color": "Olive",
+    "colorHex": "#6b7048",
+    "stock": 0
+   },
+   {
+    "sku": "LSD-OLI-M",
+    "size": "M",
+    "color": "Olive",
+    "colorHex": "#6b7048",
+    "stock": 25
+   },
+   {
+    "sku": "LSD-OLI-L",
+    "size": "L",
+    "color": "Olive",
+    "colorHex": "#6b7048",
+    "stock": 2
+   },
+   {
+    "sku": "LSD-TER-XS",
+    "size": "XS",
+    "color": "Terracotta",
+    "colorHex": "#b4532a",
+    "stock": 8
+   },
+   {
+    "sku": "LSD-TER-S",
+    "size": "S",
+    "color": "Terracotta",
+    "colorHex": "#b4532a",
+    "stock": 25
+   },
+   {
+    "sku": "LSD-TER-M",
+    "size": "M",
+    "color": "Terracotta",
+    "colorHex": "#b4532a",
+    "stock": 5
+   },
+   {
+    "sku": "LSD-TER-L",
+    "size": "L",
+    "color": "Terracotta",
+    "colorHex": "#b4532a",
+    "stock": 5
+   }
+  ]
+ },
+ {
+  "name": "Bomber Jacket",
+  "slug": "bomber-jacket",
+  "description": "A lightweight water-resistant bomber with a brushed lining, ribbed trims and a concealed zip pocket.",
+  "category": "apparel",
+  "tags": [
+   "jacket",
+   "bomber",
+   "outerwear",
+   "sale"
+  ],
+  "price": 14800,
+  "compareAtPrice": 18500,
+  "featured": true,
+  "specs": [
+   "Water-resistant nylon shell",
+   "Brushed cotton lining",
+   "Ribbed collar, cuffs and hem",
+   "Interior zip pocket"
+  ],
+  "images": [
+   {
+    "url": "/products/bomber-jacket-olive-1.jpg",
+    "alt": "Bomber Jacket in Olive",
+    "color": "Olive"
+   },
+   {
+    "url": "/products/bomber-jacket-olive-2.jpg",
+    "alt": "Bomber Jacket in Olive - detail",
+    "color": "Olive"
+   },
+   {
+    "url": "/products/bomber-jacket-black-1.jpg",
+    "alt": "Bomber Jacket in Black",
+    "color": "Black"
+   },
+   {
+    "url": "/products/bomber-jacket-black-2.jpg",
+    "alt": "Bomber Jacket in Black - detail",
+    "color": "Black"
+   },
+   {
+    "url": "/products/bomber-jacket-navy-1.jpg",
+    "alt": "Bomber Jacket in Navy",
+    "color": "Navy"
+   },
+   {
+    "url": "/products/bomber-jacket-navy-2.jpg",
+    "alt": "Bomber Jacket in Navy - detail",
+    "color": "Navy"
+   }
+  ],
+  "variants": [
+   {
+    "sku": "BJ-OLI-XS",
+    "size": "XS",
+    "color": "Olive",
+    "colorHex": "#4b5239",
+    "stock": 2
+   },
+   {
+    "sku": "BJ-OLI-S",
+    "size": "S",
+    "color": "Olive",
+    "colorHex": "#4b5239",
+    "stock": 0
+   },
+   {
+    "sku": "BJ-OLI-M",
+    "size": "M",
+    "color": "Olive",
+    "colorHex": "#4b5239",
+    "stock": 2
+   },
+   {
+    "sku": "BJ-OLI-L",
+    "size": "L",
+    "color": "Olive",
+    "colorHex": "#4b5239",
+    "stock": 5
+   },
+   {
+    "sku": "BJ-OLI-XL",
+    "size": "XL",
+    "color": "Olive",
+    "colorHex": "#4b5239",
+    "stock": 3
+   },
+   {
+    "sku": "BJ-BLA-XS",
+    "size": "XS",
+    "color": "Black",
+    "colorHex": "#222222",
+    "stock": 12
+   },
+   {
+    "sku": "BJ-BLA-S",
+    "size": "S",
+    "color": "Black",
+    "colorHex": "#222222",
+    "stock": 20
+   },
+   {
+    "sku": "BJ-BLA-M",
+    "size": "M",
+    "color": "Black",
+    "colorHex": "#222222",
+    "stock": 2
+   },
+   {
+    "sku": "BJ-BLA-L",
+    "size": "L",
+    "color": "Black",
+    "colorHex": "#222222",
+    "stock": 15
+   },
+   {
+    "sku": "BJ-BLA-XL",
+    "size": "XL",
+    "color": "Black",
+    "colorHex": "#222222",
+    "stock": 3
+   },
+   {
+    "sku": "BJ-NAV-XS",
+    "size": "XS",
+    "color": "Navy",
+    "colorHex": "#1f2a44",
+    "stock": 15
+   },
+   {
+    "sku": "BJ-NAV-S",
+    "size": "S",
+    "color": "Navy",
+    "colorHex": "#1f2a44",
+    "stock": 5
+   },
+   {
+    "sku": "BJ-NAV-M",
+    "size": "M",
+    "color": "Navy",
+    "colorHex": "#1f2a44",
+    "stock": 2
+   },
+   {
+    "sku": "BJ-NAV-L",
+    "size": "L",
+    "color": "Navy",
+    "colorHex": "#1f2a44",
+    "stock": 8
+   },
+   {
+    "sku": "BJ-NAV-XL",
+    "size": "XL",
+    "color": "Navy",
+    "colorHex": "#1f2a44",
+    "stock": 20
+   }
+  ]
+ },
+ {
+  "name": "Merino Crewneck",
+  "slug": "merino-crewneck",
+  "description": "Fine-gauge extra-fine merino that is soft against the skin, naturally temperature regulating and easy to layer.",
+  "category": "apparel",
+  "tags": [
+   "sweater",
+   "knit",
+   "merino",
+   "wool"
+  ],
+  "price": 9600,
+  "compareAtPrice": null,
+  "featured": false,
+  "specs": [
+   "100% extra-fine merino wool",
+   "Fine 12gg knit",
+   "Regular fit",
+   "Hand wash or wool cycle"
+  ],
+  "images": [
+   {
+    "url": "/products/merino-crewneck-cream-1.jpg",
+    "alt": "Merino Crewneck in Cream",
+    "color": "Cream"
+   },
+   {
+    "url": "/products/merino-crewneck-cream-2.jpg",
+    "alt": "Merino Crewneck in Cream - detail",
+    "color": "Cream"
+   },
+   {
+    "url": "/products/merino-crewneck-forest-1.jpg",
+    "alt": "Merino Crewneck in Forest",
+    "color": "Forest"
+   },
+   {
+    "url": "/products/merino-crewneck-forest-2.jpg",
+    "alt": "Merino Crewneck in Forest - detail",
+    "color": "Forest"
+   },
+   {
+    "url": "/products/merino-crewneck-camel-1.jpg",
+    "alt": "Merino Crewneck in Camel",
+    "color": "Camel"
+   },
+   {
+    "url": "/products/merino-crewneck-camel-2.jpg",
+    "alt": "Merino Crewneck in Camel - detail",
+    "color": "Camel"
+   }
+  ],
+  "variants": [
+   {
+    "sku": "MC-CRE-XS",
+    "size": "XS",
+    "color": "Cream",
+    "colorHex": "#efe6d5",
+    "stock": 5
+   },
+   {
+    "sku": "MC-CRE-S",
+    "size": "S",
+    "color": "Cream",
+    "colorHex": "#efe6d5",
+    "stock": 2
+   },
+   {
+    "sku": "MC-CRE-M",
+    "size": "M",
+    "color": "Cream",
+    "colorHex": "#efe6d5",
+    "stock": 5
+   },
+   {
+    "sku": "MC-CRE-L",
+    "size": "L",
+    "color": "Cream",
+    "colorHex": "#efe6d5",
+    "stock": 5
+   },
+   {
+    "sku": "MC-CRE-XL",
+    "size": "XL",
+    "color": "Cream",
+    "colorHex": "#efe6d5",
+    "stock": 5
+   },
+   {
+    "sku": "MC-FOR-XS",
+    "size": "XS",
+    "color": "Forest",
+    "colorHex": "#2f4a3a",
+    "stock": 0
+   },
+   {
+    "sku": "MC-FOR-S",
+    "size": "S",
+    "color": "Forest",
+    "colorHex": "#2f4a3a",
+    "stock": 2
+   },
+   {
+    "sku": "MC-FOR-M",
+    "size": "M",
+    "color": "Forest",
+    "colorHex": "#2f4a3a",
+    "stock": 25
+   },
+   {
+    "sku": "MC-FOR-L",
+    "size": "L",
+    "color": "Forest",
+    "colorHex": "#2f4a3a",
+    "stock": 2
+   },
+   {
+    "sku": "MC-FOR-XL",
+    "size": "XL",
+    "color": "Forest",
+    "colorHex": "#2f4a3a",
+    "stock": 15
+   },
+   {
+    "sku": "MC-CAM-XS",
+    "size": "XS",
+    "color": "Camel",
+    "colorHex": "#b88a52",
+    "stock": 5
+   },
+   {
+    "sku": "MC-CAM-S",
+    "size": "S",
+    "color": "Camel",
+    "colorHex": "#b88a52",
+    "stock": 12
+   },
+   {
+    "sku": "MC-CAM-M",
+    "size": "M",
+    "color": "Camel",
+    "colorHex": "#b88a52",
+    "stock": 20
+   },
+   {
+    "sku": "MC-CAM-L",
+    "size": "L",
+    "color": "Camel",
+    "colorHex": "#b88a52",
+    "stock": 20
+   },
+   {
+    "sku": "MC-CAM-XL",
+    "size": "XL",
+    "color": "Camel",
+    "colorHex": "#b88a52",
+    "stock": 20
+   }
+  ]
+ },
+ {
+  "name": "Pleated Shorts",
+  "slug": "pleated-shorts",
+  "description": "Easy pleated shorts in crisp cotton twill with a relaxed leg and a mid-thigh length.",
+  "category": "apparel",
+  "tags": [
+   "shorts",
+   "summer",
+   "chino"
+  ],
+  "price": 5400,
+  "compareAtPrice": null,
+  "featured": false,
+  "specs": [
+   "100% cotton twill",
+   "Single forward pleat",
+   "Side and back pockets",
+   "Mid-thigh length"
+  ],
+  "images": [
+   {
+    "url": "/products/pleated-shorts-stone-1.jpg",
+    "alt": "Pleated Shorts in Stone",
+    "color": "Stone"
+   },
+   {
+    "url": "/products/pleated-shorts-stone-2.jpg",
+    "alt": "Pleated Shorts in Stone - detail",
+    "color": "Stone"
+   },
+   {
+    "url": "/products/pleated-shorts-navy-1.jpg",
+    "alt": "Pleated Shorts in Navy",
+    "color": "Navy"
+   },
+   {
+    "url": "/products/pleated-shorts-navy-2.jpg",
+    "alt": "Pleated Shorts in Navy - detail",
+    "color": "Navy"
+   },
+   {
+    "url": "/products/pleated-shorts-olive-1.jpg",
+    "alt": "Pleated Shorts in Olive",
+    "color": "Olive"
+   },
+   {
+    "url": "/products/pleated-shorts-olive-2.jpg",
+    "alt": "Pleated Shorts in Olive - detail",
+    "color": "Olive"
+   }
+  ],
+  "variants": [
+   {
+    "sku": "PS-STO-XS",
+    "size": "XS",
+    "color": "Stone",
+    "colorHex": "#cfc7b5",
+    "stock": 3
+   },
+   {
+    "sku": "PS-STO-S",
+    "size": "S",
+    "color": "Stone",
+    "colorHex": "#cfc7b5",
+    "stock": 20
+   },
+   {
+    "sku": "PS-STO-M",
+    "size": "M",
+    "color": "Stone",
+    "colorHex": "#cfc7b5",
+    "stock": 12
+   },
+   {
+    "sku": "PS-STO-L",
+    "size": "L",
+    "color": "Stone",
+    "colorHex": "#cfc7b5",
+    "stock": 25
+   },
+   {
+    "sku": "PS-STO-XL",
+    "size": "XL",
+    "color": "Stone",
+    "colorHex": "#cfc7b5",
+    "stock": 15
+   },
+   {
+    "sku": "PS-NAV-XS",
+    "size": "XS",
+    "color": "Navy",
+    "colorHex": "#243457",
+    "stock": 20
+   },
+   {
+    "sku": "PS-NAV-S",
+    "size": "S",
+    "color": "Navy",
+    "colorHex": "#243457",
+    "stock": 5
+   },
+   {
+    "sku": "PS-NAV-M",
+    "size": "M",
+    "color": "Navy",
+    "colorHex": "#243457",
+    "stock": 8
+   },
+   {
+    "sku": "PS-NAV-L",
+    "size": "L",
+    "color": "Navy",
+    "colorHex": "#243457",
+    "stock": 2
+   },
+   {
+    "sku": "PS-NAV-XL",
+    "size": "XL",
+    "color": "Navy",
+    "colorHex": "#243457",
+    "stock": 20
+   },
+   {
+    "sku": "PS-OLI-XS",
+    "size": "XS",
+    "color": "Olive",
+    "colorHex": "#6f7650",
+    "stock": 25
+   },
+   {
+    "sku": "PS-OLI-S",
+    "size": "S",
+    "color": "Olive",
+    "colorHex": "#6f7650",
+    "stock": 20
+   },
+   {
+    "sku": "PS-OLI-M",
+    "size": "M",
+    "color": "Olive",
+    "colorHex": "#6f7650",
+    "stock": 8
+   },
+   {
+    "sku": "PS-OLI-L",
+    "size": "L",
+    "color": "Olive",
+    "colorHex": "#6f7650",
+    "stock": 15
+   },
+   {
+    "sku": "PS-OLI-XL",
+    "size": "XL",
+    "color": "Olive",
+    "colorHex": "#6f7650",
+    "stock": 20
+   }
+  ]
+ },
+ {
+  "name": "Court Sneaker",
+  "slug": "court-sneaker",
+  "description": "A minimalist low-top court sneaker in smooth full-grain leather on a cushioned, stitched cupsole.",
+  "category": "shoes",
+  "tags": [
+   "sneakers",
+   "shoes",
+   "trainers",
+   "leather"
+  ],
+  "price": 9500,
+  "compareAtPrice": null,
+  "featured": true,
+  "specs": [
+   "Full-grain leather upper",
+   "Cushioned leather insole",
+   "Stitched rubber cupsole",
+   "True to size"
+  ],
+  "images": [
+   {
+    "url": "/products/court-sneaker-white-1.jpg",
+    "alt": "Court Sneaker in White",
+    "color": "White"
+   },
+   {
+    "url": "/products/court-sneaker-white-2.jpg",
+    "alt": "Court Sneaker in White - detail",
+    "color": "White"
+   },
+   {
+    "url": "/products/court-sneaker-black-1.jpg",
+    "alt": "Court Sneaker in Black",
+    "color": "Black"
+   },
+   {
+    "url": "/products/court-sneaker-black-2.jpg",
+    "alt": "Court Sneaker in Black - detail",
+    "color": "Black"
+   },
+   {
+    "url": "/products/court-sneaker-sand-1.jpg",
+    "alt": "Court Sneaker in Sand",
+    "color": "Sand"
+   },
+   {
+    "url": "/products/court-sneaker-sand-2.jpg",
+    "alt": "Court Sneaker in Sand - detail",
+    "color": "Sand"
+   }
+  ],
+  "variants": [
+   {
+    "sku": "CS-WHI-7",
+    "size": "7",
+    "color": "White",
+    "colorHex": "#f3f2ee",
+    "stock": 8
+   },
+   {
+    "sku": "CS-WHI-8",
+    "size": "8",
+    "color": "White",
+    "colorHex": "#f3f2ee",
+    "stock": 0
+   },
+   {
+    "sku": "CS-WHI-9",
+    "size": "9",
+    "color": "White",
+    "colorHex": "#f3f2ee",
+    "stock": 25
+   },
+   {
+    "sku": "CS-WHI-10",
+    "size": "10",
+    "color": "White",
+    "colorHex": "#f3f2ee",
+    "stock": 3
+   },
+   {
+    "sku": "CS-WHI-11",
+    "size": "11",
+    "color": "White",
+    "colorHex": "#f3f2ee",
+    "stock": 12
+   },
+   {
+    "sku": "CS-WHI-12",
+    "size": "12",
+    "color": "White",
+    "colorHex": "#f3f2ee",
+    "stock": 15
+   },
+   {
+    "sku": "CS-BLA-7",
+    "size": "7",
+    "color": "Black",
+    "colorHex": "#262626",
+    "stock": 0
+   },
+   {
+    "sku": "CS-BLA-8",
+    "size": "8",
+    "color": "Black",
+    "colorHex": "#262626",
+    "stock": 0
+   },
+   {
+    "sku": "CS-BLA-9",
+    "size": "9",
+    "color": "Black",
+    "colorHex": "#262626",
+    "stock": 12
+   },
+   {
+    "sku": "CS-BLA-10",
+    "size": "10",
+    "color": "Black",
+    "colorHex": "#262626",
+    "stock": 12
+   },
+   {
+    "sku": "CS-BLA-11",
+    "size": "11",
+    "color": "Black",
+    "colorHex": "#262626",
+    "stock": 20
+   },
+   {
+    "sku": "CS-BLA-12",
+    "size": "12",
+    "color": "Black",
+    "colorHex": "#262626",
+    "stock": 5
+   },
+   {
+    "sku": "CS-SAN-7",
+    "size": "7",
+    "color": "Sand",
+    "colorHex": "#cdbd9d",
+    "stock": 20
+   },
+   {
+    "sku": "CS-SAN-8",
+    "size": "8",
+    "color": "Sand",
+    "colorHex": "#cdbd9d",
+    "stock": 3
+   },
+   {
+    "sku": "CS-SAN-9",
+    "size": "9",
+    "color": "Sand",
+    "colorHex": "#cdbd9d",
+    "stock": 2
+   },
+   {
+    "sku": "CS-SAN-10",
+    "size": "10",
+    "color": "Sand",
+    "colorHex": "#cdbd9d",
+    "stock": 0
+   },
+   {
+    "sku": "CS-SAN-11",
+    "size": "11",
+    "color": "Sand",
+    "colorHex": "#cdbd9d",
+    "stock": 12
+   },
+   {
+    "sku": "CS-SAN-12",
+    "size": "12",
+    "color": "Sand",
+    "colorHex": "#cdbd9d",
+    "stock": 5
+   }
+  ]
+ },
+ {
+  "name": "Leather Chelsea Boot",
+  "slug": "leather-chelsea-boot",
+  "description": "A sleek Chelsea boot with elastic side gussets, a pull tab and a durable Goodyear-welted sole.",
+  "category": "shoes",
+  "tags": [
+   "boots",
+   "shoes",
+   "chelsea",
+   "leather"
+  ],
+  "price": 18900,
+  "compareAtPrice": null,
+  "featured": false,
+  "specs": [
+   "Calf leather upper",
+   "Goodyear-welted construction",
+   "Elastic side gussets",
+   "Fits true to size"
+  ],
+  "images": [
+   {
+    "url": "/products/leather-chelsea-boot-black-1.jpg",
+    "alt": "Leather Chelsea Boot in Black",
+    "color": "Black"
+   },
+   {
+    "url": "/products/leather-chelsea-boot-black-2.jpg",
+    "alt": "Leather Chelsea Boot in Black - detail",
+    "color": "Black"
+   },
+   {
+    "url": "/products/leather-chelsea-boot-tan-1.jpg",
+    "alt": "Leather Chelsea Boot in Tan",
+    "color": "Tan"
+   },
+   {
+    "url": "/products/leather-chelsea-boot-tan-2.jpg",
+    "alt": "Leather Chelsea Boot in Tan - detail",
+    "color": "Tan"
+   },
+   {
+    "url": "/products/leather-chelsea-boot-espresso-1.jpg",
+    "alt": "Leather Chelsea Boot in Espresso",
+    "color": "Espresso"
+   },
+   {
+    "url": "/products/leather-chelsea-boot-espresso-2.jpg",
+    "alt": "Leather Chelsea Boot in Espresso - detail",
+    "color": "Espresso"
+   }
+  ],
+  "variants": [
+   {
+    "sku": "LCB-BLA-7",
+    "size": "7",
+    "color": "Black",
+    "colorHex": "#1e1e1e",
+    "stock": 25
+   },
+   {
+    "sku": "LCB-BLA-8",
+    "size": "8",
+    "color": "Black",
+    "colorHex": "#1e1e1e",
+    "stock": 15
+   },
+   {
+    "sku": "LCB-BLA-9",
+    "size": "9",
+    "color": "Black",
+    "colorHex": "#1e1e1e",
+    "stock": 5
+   },
+   {
+    "sku": "LCB-BLA-10",
+    "size": "10",
+    "color": "Black",
+    "colorHex": "#1e1e1e",
+    "stock": 5
+   },
+   {
+    "sku": "LCB-BLA-11",
+    "size": "11",
+    "color": "Black",
+    "colorHex": "#1e1e1e",
+    "stock": 12
+   },
+   {
+    "sku": "LCB-BLA-12",
+    "size": "12",
+    "color": "Black",
+    "colorHex": "#1e1e1e",
+    "stock": 25
+   },
+   {
+    "sku": "LCB-TAN-7",
+    "size": "7",
+    "color": "Tan",
+    "colorHex": "#a1683a",
+    "stock": 15
+   },
+   {
+    "sku": "LCB-TAN-8",
+    "size": "8",
+    "color": "Tan",
+    "colorHex": "#a1683a",
+    "stock": 3
+   },
+   {
+    "sku": "LCB-TAN-9",
+    "size": "9",
+    "color": "Tan",
+    "colorHex": "#a1683a",
+    "stock": 5
+   },
+   {
+    "sku": "LCB-TAN-10",
+    "size": "10",
+    "color": "Tan",
+    "colorHex": "#a1683a",
+    "stock": 8
+   },
+   {
+    "sku": "LCB-TAN-11",
+    "size": "11",
+    "color": "Tan",
+    "colorHex": "#a1683a",
+    "stock": 0
+   },
+   {
+    "sku": "LCB-TAN-12",
+    "size": "12",
+    "color": "Tan",
+    "colorHex": "#a1683a",
+    "stock": 8
+   },
+   {
+    "sku": "LCB-ESP-7",
+    "size": "7",
+    "color": "Espresso",
+    "colorHex": "#4a3022",
+    "stock": 12
+   },
+   {
+    "sku": "LCB-ESP-8",
+    "size": "8",
+    "color": "Espresso",
+    "colorHex": "#4a3022",
+    "stock": 5
+   },
+   {
+    "sku": "LCB-ESP-9",
+    "size": "9",
+    "color": "Espresso",
+    "colorHex": "#4a3022",
+    "stock": 12
+   },
+   {
+    "sku": "LCB-ESP-10",
+    "size": "10",
+    "color": "Espresso",
+    "colorHex": "#4a3022",
+    "stock": 25
+   },
+   {
+    "sku": "LCB-ESP-11",
+    "size": "11",
+    "color": "Espresso",
+    "colorHex": "#4a3022",
+    "stock": 0
+   },
+   {
+    "sku": "LCB-ESP-12",
+    "size": "12",
+    "color": "Espresso",
+    "colorHex": "#4a3022",
+    "stock": 0
+   }
+  ]
+ },
+ {
+  "name": "Canvas Tote",
+  "slug": "canvas-tote",
+  "description": "A roomy everyday tote in heavy 16oz canvas with reinforced handles and an inner zip pocket.",
+  "category": "accessories",
+  "tags": [
+   "bag",
+   "tote",
+   "canvas"
+  ],
+  "price": 3800,
+  "compareAtPrice": null,
+  "featured": false,
+  "specs": [
+   "16oz cotton canvas",
+   "Reinforced stitched handles",
+   "Inner zip pocket",
+   "38 x 40 x 12 cm"
+  ],
+  "images": [
+   {
+    "url": "/products/canvas-tote-natural-1.jpg",
+    "alt": "Canvas Tote in Natural",
+    "color": "Natural"
+   },
+   {
+    "url": "/products/canvas-tote-natural-2.jpg",
+    "alt": "Canvas Tote in Natural - detail",
+    "color": "Natural"
+   },
+   {
+    "url": "/products/canvas-tote-black-1.jpg",
+    "alt": "Canvas Tote in Black",
+    "color": "Black"
+   },
+   {
+    "url": "/products/canvas-tote-black-2.jpg",
+    "alt": "Canvas Tote in Black - detail",
+    "color": "Black"
+   },
+   {
+    "url": "/products/canvas-tote-rust-1.jpg",
+    "alt": "Canvas Tote in Rust",
+    "color": "Rust"
+   },
+   {
+    "url": "/products/canvas-tote-rust-2.jpg",
+    "alt": "Canvas Tote in Rust - detail",
+    "color": "Rust"
+   }
+  ],
+  "variants": [
+   {
+    "sku": "CT-NAT-OneSize",
+    "size": "One Size",
+    "color": "Natural",
+    "colorHex": "#e4dcc8",
+    "stock": 25
+   },
+   {
+    "sku": "CT-BLA-OneSize",
+    "size": "One Size",
+    "color": "Black",
+    "colorHex": "#222222",
+    "stock": 5
+   },
+   {
+    "sku": "CT-RUS-OneSize",
+    "size": "One Size",
+    "color": "Rust",
+    "colorHex": "#a8482b",
+    "stock": 12
+   }
+  ]
+ },
+ {
+  "name": "Dad Cap",
+  "slug": "dad-cap",
+  "description": "A soft, unstructured six-panel cap in washed cotton twill with a curved brim and adjustable strap.",
+  "category": "accessories",
+  "tags": [
+   "cap",
+   "hat",
+   "sale"
+  ],
+  "price": 2800,
+  "compareAtPrice": 3500,
+  "featured": false,
+  "specs": [
+   "100% washed cotton twill",
+   "Unstructured six-panel",
+   "Adjustable metal strap",
+   "One size fits most"
+  ],
+  "images": [
+   {
+    "url": "/products/dad-cap-navy-1.jpg",
+    "alt": "Dad Cap in Navy",
+    "color": "Navy"
+   },
+   {
+    "url": "/products/dad-cap-navy-2.jpg",
+    "alt": "Dad Cap in Navy - detail",
+    "color": "Navy"
+   },
+   {
+    "url": "/products/dad-cap-khaki-1.jpg",
+    "alt": "Dad Cap in Khaki",
+    "color": "Khaki"
+   },
+   {
+    "url": "/products/dad-cap-khaki-2.jpg",
+    "alt": "Dad Cap in Khaki - detail",
+    "color": "Khaki"
+   },
+   {
+    "url": "/products/dad-cap-black-1.jpg",
+    "alt": "Dad Cap in Black",
+    "color": "Black"
+   },
+   {
+    "url": "/products/dad-cap-black-2.jpg",
+    "alt": "Dad Cap in Black - detail",
+    "color": "Black"
+   }
+  ],
+  "variants": [
+   {
+    "sku": "DC-NAV-OneSize",
+    "size": "One Size",
+    "color": "Navy",
+    "colorHex": "#243457",
+    "stock": 12
+   },
+   {
+    "sku": "DC-KHA-OneSize",
+    "size": "One Size",
+    "color": "Khaki",
+    "colorHex": "#b9a77a",
+    "stock": 12
+   },
+   {
+    "sku": "DC-BLA-OneSize",
+    "size": "One Size",
+    "color": "Black",
+    "colorHex": "#222222",
+    "stock": 8
+   }
+  ]
+ },
+ {
+  "name": "Leather Belt",
+  "slug": "leather-belt",
+  "description": "A classic 3cm belt in vegetable-tanned Italian leather with a solid brushed-steel buckle.",
+  "category": "accessories",
+  "tags": [
+   "belt",
+   "leather",
+   "accessories"
+  ],
+  "price": 4800,
+  "compareAtPrice": null,
+  "featured": false,
+  "specs": [
+   "Vegetable-tanned leather",
+   "Brushed steel buckle",
+   "3cm width",
+   "Five adjustment holes"
+  ],
+  "images": [
+   {
+    "url": "/products/leather-belt-black-1.jpg",
+    "alt": "Leather Belt in Black",
+    "color": "Black"
+   },
+   {
+    "url": "/products/leather-belt-black-2.jpg",
+    "alt": "Leather Belt in Black - detail",
+    "color": "Black"
+   },
+   {
+    "url": "/products/leather-belt-tan-1.jpg",
+    "alt": "Leather Belt in Tan",
+    "color": "Tan"
+   },
+   {
+    "url": "/products/leather-belt-tan-2.jpg",
+    "alt": "Leather Belt in Tan - detail",
+    "color": "Tan"
+   }
+  ],
+  "variants": [
+   {
+    "sku": "LB-BLA-S",
+    "size": "S",
+    "color": "Black",
+    "colorHex": "#1f1f1f",
+    "stock": 5
+   },
+   {
+    "sku": "LB-BLA-M",
+    "size": "M",
+    "color": "Black",
+    "colorHex": "#1f1f1f",
+    "stock": 3
+   },
+   {
+    "sku": "LB-BLA-L",
+    "size": "L",
+    "color": "Black",
+    "colorHex": "#1f1f1f",
+    "stock": 20
+   },
+   {
+    "sku": "LB-TAN-S",
+    "size": "S",
+    "color": "Tan",
+    "colorHex": "#a1683a",
+    "stock": 12
+   },
+   {
+    "sku": "LB-TAN-M",
+    "size": "M",
+    "color": "Tan",
+    "colorHex": "#a1683a",
+    "stock": 3
+   },
+   {
+    "sku": "LB-TAN-L",
+    "size": "L",
+    "color": "Tan",
+    "colorHex": "#a1683a",
+    "stock": 5
+   }
+  ]
+ }
+]
